@@ -33,7 +33,7 @@ int wave3pos = 0;
 int wave3amp= 0;
 int wave4pos = 0;
 int wave4amp= 0;
-float idle[8192];
+float idle[16384];
 int waveCounter = 0;
 
 void makeIdleWave(float *points) {
@@ -44,8 +44,8 @@ void makeIdleWave(float *points) {
     float amp3 = sinf(0.011 * wave3amp) * 40;
     float amp4 = sinf(0.031 * wave4amp) * 20;
     // calculate how many invisible lines there are on each side
-    int skip = (1024 - State->width) / 2;
-    int end = 1024 - skip;
+    int skip = (2048 - State->width) / 2;
+    int end = 2048 - skip;
     for (i = skip; i < end; i++) {
         float val = sinf(0.013 * (wave1pos + i)) * amp1
                   + sinf(0.029 * (wave2pos + i)) * amp2;
@@ -71,8 +71,8 @@ int main(int launchID) {
 
     // calculate how many invisible lines there are on each side
     int width = State->width;
-    int skip = (1024 - width) / 2;
-    int end = 1024 - skip;
+    int skip = (2048 - width) / 2;
+    int end = 2048 - skip;
 
     if (State->idle) {
 

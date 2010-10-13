@@ -141,10 +141,10 @@ float autorotation = 0;
 void makeIdleWave(float *points) {
     int i;
     // show a number of superimposed moving sinewaves
-    float amp1 = sinf(0.007 * wave1amp) * 120 * 1024;
-    float amp2 = sinf(0.023 * wave2amp) * 80 * 1024;
-    float amp3 = sinf(0.011 * wave3amp) * 40 * 1024;
-    float amp4 = sinf(0.031 * wave4amp) * 20 * 1024;
+    float amp1 = sinf(0.007 * wave1amp) * 120 * 2048;
+    float amp2 = sinf(0.023 * wave2amp) * 80 * 2048;
+    float amp3 = sinf(0.011 * wave3amp) * 40 * 2048;
+    float amp4 = sinf(0.031 * wave4amp) * 20 * 2048;
     for (i = 0; i < 256; i++) {
         float val = sinf(0.013 * (wave1pos + i * 4)) * amp1
                   + sinf(0.029 * (wave2pos + i * 4)) * amp2;

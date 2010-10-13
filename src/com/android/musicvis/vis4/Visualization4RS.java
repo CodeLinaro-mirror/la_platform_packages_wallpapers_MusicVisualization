@@ -70,7 +70,7 @@ class Visualization4RS extends RenderScriptScene {
     private ProgramVertex mPVBackground;
     private ProgramVertex.MatrixAllocation mPVAlloc;
 
-    private short [] mVizData = new short[1024];
+    private short [] mVizData = new short[2048];
 
     private static final int RSID_STATE = 0;
     private static final int RSID_POINTS = 1;

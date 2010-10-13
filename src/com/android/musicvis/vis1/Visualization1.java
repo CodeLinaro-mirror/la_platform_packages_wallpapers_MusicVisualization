@@ -56,7 +56,7 @@ public class Visualization1 extends WallpaperService {
         private int mWidth;
         private float mCenterX;
         private float mCenterY;
-        private short [] mAudioData = new short[1024];
+        private short [] mAudioData = new short[2048];
 
         private final Runnable mDrawCube = new Runnable() {
             public void run() {
