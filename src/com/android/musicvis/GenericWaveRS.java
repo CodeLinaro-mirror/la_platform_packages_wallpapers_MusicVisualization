@@ -63,16 +63,16 @@ public class GenericWaveRS extends RenderScriptScene {
     protected Allocation mPointAlloc;
     // 1024 lines, with 4 points per line (2 space, 2 texture) each consisting of x and y,
     // so 8 floats per line.
-    protected float [] mPointData = new float[1024*8];
+    protected float [] mPointData = new float[1024*8*2];
 
     private Allocation mLineIdxAlloc;
     // 2 indices per line
-    private short [] mIndexData = new short[1024*2];
+    private short [] mIndexData = new short[1024*2*2];
 
     private ProgramVertex mPVBackground;
     private ProgramVertex.MatrixAllocation mPVAlloc;
 
-    protected short [] mVizData = new short[1024];
+    protected short [] mVizData = new short[1024*2];
 
     private ProgramFragment mPfBackground;
     private Sampler mSampler;

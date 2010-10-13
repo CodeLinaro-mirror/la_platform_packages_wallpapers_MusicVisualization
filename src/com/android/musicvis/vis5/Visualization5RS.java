@@ -89,7 +89,7 @@ class Visualization5RS extends RenderScriptScene {
     // 2 indices per line
     private short [] mIndexData = new short[256*2];
 
-    private short [] mVizData = new short[1024];
+    private short [] mVizData = new short[2048];
 
     private static final int RSID_STATE = 0;
     private static final int RSID_POINTS = 1;
