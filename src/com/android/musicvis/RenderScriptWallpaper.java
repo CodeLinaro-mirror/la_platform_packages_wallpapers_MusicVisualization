@@ -88,7 +88,9 @@ public abstract class RenderScriptWallpaper<T extends RenderScriptScene> extends
 
         @Override
         public void onTouchEvent(MotionEvent event) {
-            mRenderer.onTouchEvent(event);
+            if(mRenderer != null){
+                mRenderer.onTouchEvent(event);
+            }
         }
 
         @Override
