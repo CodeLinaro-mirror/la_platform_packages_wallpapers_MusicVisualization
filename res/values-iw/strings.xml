@@ -19,9 +19,9 @@
 
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="wallpapers" msgid="7646602778647576267">"טפטים לוויזואליזציה של מוסיקה"</string>
+    <string name="wallpapers" msgid="7646602778647576267">"טפטים לוויזואליזציה של מוזיקה"</string>
     <string name="author" msgid="6199067265817633685">"Google"</string>
-    <string name="vis2_desc" msgid="192540837551311681">"מצייר את גל הקול של רצועת מוסיקה המופעלת כעת."</string>
+    <string name="vis2_desc" msgid="192540837551311681">"מצייר את גל הקול של רצועת מוזיקה המופעלת כעת."</string>
     <string name="vis3_desc" msgid="3878566533630652215">"מציג את ספקטרום התדרים של רצועת מוזיקה המופעלת כעת."</string>
     <string name="vis4_desc" msgid="2752246332053894804">"מדמה מד קול אנלוגי."</string>
     <string name="vis5_desc" msgid="4777817231155032917">"כל הוויזואליזציות של המוסיקה יחד, מסתובבות לאט בתלת-ממד."</string>
